@@ -1,0 +1,57 @@
+Number of movies from command line argument: 3
+ 
+Enter details for movie 1:
+Title: Inception
+Genre: Sci-Fi
+Rating (out of 10): 8.8
+Total copies: 5
+Rented copies: 3
+ 
+Enter details for movie 2:
+Title: The Godfather
+Genre: Crime
+Rating (out of 10): -1
+Invalid value, please try again: 9.2
+Total copies: 3
+Rented copies: 3
+ 
+Enter details for movie 3:
+Title: Toy Story
+Genre: Animation
+Rating (out of 10): 8.3
+Total copies: 4
+Rented copies: 1
+ 
+---
+Commands:
+- search <title>: Search for a movie by title and display details.
+- rent <title>: Attempt to rent a movie by title, increasing rented copies if available.
+---
+ 
+Enter command: search Inception
+ 
+Movie details:
+- Title: Inception
+- Genre: Sci-Fi
+- Rating: 8.8
+- Available copies: 2
+ 
+Enter command: rent Inception
+ 
+Rent successful! Available copies for Inception: 1
+ 
+Enter command: rent The Godfather
+ 
+Error: All copies of "The Godfather" are currently rented out.
+ 
+Enter command: rent Toy Story
+ 
+Rent successful! Available copies for Toy Story: 2
+ 
+Enter command: search Toy Story
+ 
+Movie details:
+- Title: Toy Story
+- Genre: Animation
+- Rating: 8.3
+- Available copies: 2
